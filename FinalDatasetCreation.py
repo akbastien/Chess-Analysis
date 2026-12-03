@@ -276,7 +276,7 @@ def makeGraph (vec):
 
 
 ##########################SET DIRECTORY#############################################################################
-df = pd.read_csv(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\ChessData.csv")
+df = pd.read_csv(r"...\ChessData.csv")
 
 
 
@@ -312,7 +312,7 @@ df = df.join(centrality_df)
 
 ###########################################SET DIRECTORY##########################################################
 
-df.to_csv(r'C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\FinalModelDF.csv', index=False)
+df.to_csv(r'...\FinalModelDF.csv', index=False)
 
 
 
@@ -334,6 +334,6 @@ assert set(train_df["Game No"]).isdisjoint(test_df["Game No"])
 
 ##################################SET DIRECTORY################################################################
 
-train_df.to_csv(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\FinalModelTrain.csv", index=False)
-test_df.to_csv(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\FinalModelTest.csv", index=False)
+train_df.to_csv(r"...\FinalModelTrain.csv", index=False)
+test_df.to_csv(r"...\FinalModelTest.csv", index=False)
 
