@@ -98,8 +98,8 @@ def DataToDataset(directory): #make sure to put an r before listing the director
 
 
 
-chessData = DataToDataset(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Chess Games")
+chessData = DataToDataset(r"...\Chess Games")
 
-chessData.to_csv(r'C:\Users\akbas\Desktop\MATH 495\Chess Analysis\ChessData.csv', index=False)
+chessData.to_csv(r'...\ChessData.csv', index=False)
                     
                     
