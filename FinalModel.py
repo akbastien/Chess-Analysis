@@ -25,8 +25,8 @@ dropTies = True
 dropFirstMoves = True
 numMoves = 10
 
-df_train = pd.read_csv(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\FinalModelTrain.csv")
-df_test = pd.read_csv(r"C:\Users\akbas\Desktop\MATH 495\Chess Analysis\Dataframes\FinalModelTest.csv")
+df_train = pd.read_csv(r"...\FinalModelTrain.csv")
+df_test = pd.read_csv(r"...\FinalModelTest.csv")
 
 
 if dropTies == True:
